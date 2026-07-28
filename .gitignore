@@ -1,0 +1,23 @@
+# Secrets - อย่า commit เด็ดขาด
+.env
+.env.local
+.env.*.local
+*.key
+supabase/.env
+
+# Dependencies
+node_modules/
+.deno/
+
+# Build
+dist/
+build/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
